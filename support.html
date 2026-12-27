@@ -80,7 +80,7 @@
   <main>
     <header>
       <h1>LC Dynamics Simulator Support</h1>
-      <p class="muted">Support information for LC Dynamics Simulator for macOS.</p>
+      <p class="muted">Support information for LC Dynamics Simulator for macOS and Windows.</p>
       <nav class="lang"><a href="#en">English</a></nav>
     </header>
 
@@ -95,7 +95,7 @@
     <section>
       <h2>概要</h2>
       <p>
-        LC Dynamics Simulator は、液晶セルの電圧応答をセル厚方向の1次元モデルで計算し、透過率、容量、セル内部の配向、電位、流速、偏光状態、視野角特性を表示する macOS アプリです。ダイレクタの回転と液晶の流れ（バックフロー）を連成して解きます。研究、設計検討、教育用途での利用を想定しています。
+        LC Dynamics Simulator は、液晶セルの電圧応答をセル厚方向の1次元モデルで計算し、透過率、容量、セル内部の配向、電位、流速、偏光状態、視野角特性を表示する macOS / Windows アプリです。ダイレクタの回転と液晶の流れ（バックフロー）を連成して解きます。研究、設計検討、教育用途での利用を想定しています。
       </p>
       <p>
         TN、STN、ECB、VA など、縦電界で駆動するセルに対応します。IPS・FFS などの横電界方式、上下で異なる表面角（ハイブリッド配向）、界面での屈折は扱いません。
@@ -105,8 +105,8 @@
     <section>
       <h2>動作環境</h2>
       <ul>
-        <li>macOS 14.0 以降</li>
-        <li>Apple Silicon Mac</li>
+        <li>Mac版：macOS 14.0 以降、Apple Silicon Mac</li>
+        <li>Windows版：Windows 11、または Windows 10 バージョン 1809 以降（64ビット、Intel / AMD）</li>
       </ul>
     </section>
 
@@ -126,8 +126,8 @@
     <section>
       <h2>お問い合わせ時に含めてほしい情報</h2>
       <ul>
-        <li>macOS のバージョン</li>
-        <li>アプリのバージョン（アプリメニューの「LC Dynamics Simulatorについて」で確認できます）</li>
+        <li>macOS または Windows のバージョン</li>
+        <li>アプリのバージョン（Mac版はアプリメニューの「LC Dynamics Simulatorについて」、Windows版は Help &gt; About LC Dynamics Simulator で確認できます）</li>
         <li>発生した問題の内容と、問題が再現する操作手順</li>
         <li>計算条件のパラメータファイル（ファイル &gt; Save Parameters… で保存できます）</li>
         <li>SIMULATION LOG に表示されたエラーの文面</li>
@@ -142,14 +142,14 @@
           計算開始直後は初期配向を計算するため、進捗率ではなく往復するバーが表示されます。条件によって時間がかかりますが、エラーではありません。
         </li>
         <li>
-          既定の条件（Accurate、1500ステップ）では、計算に1〜2分程度かかります。条件を探す段階では、Solver タブの Calculation mode を Fast にし、Total steps を減らすと短時間で確認できます。
+          既定の条件（Accurate、1500ステップ）では、計算に1〜3分程度かかります（コンピューターの性能によります）。条件を探す段階では、Solver タブの Calculation mode を Fast にし、Total steps を減らすと短時間で確認できます。
         </li>
         <li>入力値の範囲は検査しません。単位、符号、桁を確認してください。</li>
         <li>
-          結果のCSVは Excel で開ける形式（UTF-8、BOM付き）です。保存するときは、書き込み権限のあるフォルダを選択してください。
+          結果のCSVは 表計算ソフトで開ける形式（UTF-8、BOM付き）です。保存するときは、書き込み権限のあるフォルダを選択してください。
         </li>
         <li>
-          計算条件は JSON 形式のパラメータファイルに保存できます。保存したファイルをアプリのアイコンへドロップしても読み込めます。
+          計算条件は JSON 形式のパラメータファイルに保存できます。保存したファイルは、アプリのアイコンへのドロップ（Mac版）や「プログラムから開く」（Windows版）でも読み込めます。
         </li>
         <li>視野角図の極角は液晶層内での伝搬角です。空気中の視野角と比べる場合は、屈折を考慮して換算してください。</li>
       </ul>
@@ -173,7 +173,7 @@
     <section>
       <h2>Overview</h2>
       <p>
-        LC Dynamics Simulator is a macOS app that computes the voltage response of a liquid-crystal cell
+        LC Dynamics Simulator is a macOS and Windows app that computes the voltage response of a liquid-crystal cell
         with a one-dimensional model through the cell thickness and displays transmittance, capacitance,
         internal orientation, potential, flow, polarization, and viewing-angle characteristics.
         It couples director rotation with liquid-crystal flow (backflow), and is intended for research,
@@ -188,8 +188,8 @@
     <section>
       <h2>Requirements</h2>
       <ul>
-        <li>macOS 14.0 or later</li>
-        <li>Mac with Apple silicon</li>
+        <li>Mac version: macOS 14.0 or later, Mac with Apple silicon</li>
+        <li>Windows version: Windows 11, or Windows 10 version 1809 or later (64-bit, Intel / AMD)</li>
       </ul>
     </section>
 
@@ -204,7 +204,7 @@
     <section>
       <h2>Please Include</h2>
       <ul>
-        <li>macOS version and app version (see About LC Dynamics Simulator)</li>
+        <li>macOS or Windows version, and app version (see About LC Dynamics Simulator)</li>
         <li>What happened, and the steps that reproduce it</li>
         <li>Your parameter file (File &gt; Save Parameters…)</li>
         <li>The error text shown in SIMULATION LOG</li>
@@ -220,12 +220,12 @@
           instead of showing a percentage. This can take a while and is not an error.
         </li>
         <li>
-          With the defaults (Accurate, 1500 steps) a run takes about 1–2 minutes. While exploring,
+          With the defaults (Accurate, 1500 steps) a run takes about 1–3 minutes, depending on the computer. While exploring,
           set Calculation mode to Fast on the Solver tab and reduce Total steps.
         </li>
         <li>Input ranges are not checked; please verify units, signs, and magnitudes.</li>
-        <li>Result CSV files open in Excel (UTF-8 with BOM). Choose a writable folder when saving.</li>
-        <li>Parameters can be saved as JSON files and loaded again, also by dropping them on the app icon.</li>
+        <li>Result CSV files open in spreadsheets (UTF-8 with BOM). Choose a writable folder when saving.</li>
+        <li>Parameters can be saved as JSON files and loaded again, also by dropping them on the app icon (Mac) or with Open with (Windows).</li>
         <li>Polar angles in viewing-angle maps are propagation angles inside the liquid crystal; convert with refraction in mind when comparing with viewing angles in air.</li>
       </ul>
     </section>
